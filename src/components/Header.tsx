@@ -10,6 +10,7 @@ export function Header() {
       </Link>
       <nav className="site-nav" aria-label="Primary navigation">
         <Link href="/#cleaner">Cleaner</Link>
+        <Link href="/tools">Tools</Link>
         <Link href="/how-ai-text-watermarks-work">How watermarks work</Link>
         <a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub ↗</a>
       </nav>
