@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 const examples = [
   "Remove the em dashes from this paragraph and use commas instead: …",
-  "Are there any invisible characters in this text? Show me where: …",
+  "Check the attached file for invisible characters and show me where they are.",
   "Turn this Markdown into plain text I can paste into an email: …",
   "Clean this ChatGPT answer so it pastes cleanly into Google Docs: …"
 ];
@@ -79,10 +79,23 @@ export default function ClaudeConnectorPage() {
           undetectable as AI writing. <Link href="/how-ai-text-watermarks-work">How AI text watermarks work</Link> explains the difference.
         </p>
       </div>
+      <h2>Checking for hidden characters</h2>
       <p>
-        Claude passes your text to the tools by copying it into the tool call. Text you type or paste into the chat arrives as it is. For the most exact
-        check of a document with hidden characters, you can also use the <Link href="/invisible-character-detector">invisible character detector</Link> on
-        this site, which reads the text directly in your browser.
+        Claude passes text to the tools by copying it into the tool call. Two things follow from that:
+      </p>
+      <ul>
+        <li>
+          The Claude app removes invisible characters from text you type or paste into a chat message before Claude reads it, so a pasted message will always check
+          clean. To check text for hidden characters, attach it as a file (.txt, .md or similar) instead.
+        </li>
+        <li>
+          Zero-width characters in an attached file reach the tools. Unusual spaces, such as a no-break space, can turn into ordinary spaces when Claude
+          copies the text.
+        </li>
+      </ul>
+      <p>
+        For an exact check of every character, use the <Link href="/invisible-character-detector">invisible character detector</Link> on this site, which
+        reads the text directly in your browser. Cleaning em dashes, Markdown and curly quotes works the same either way.
       </p>
 
       <h2>Privacy</h2>
