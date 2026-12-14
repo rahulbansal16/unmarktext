@@ -132,7 +132,7 @@ export const tools = [
     name: "find_invisible_characters",
     title: "Find invisible characters",
     description:
-      "Report the invisible Unicode characters (zero-width spaces, joiners, direction marks, byte order marks, soft hyphens) and unusual spaces in text, with each character's name, code point, count and line and column. Does not change the text. Pass the text character for character. Chat apps can remove invisible characters from pasted messages, so if pasted text checks clean, say the check may be incomplete and suggest attaching the text as a file.",
+      "Report the invisible Unicode characters (zero-width spaces, joiners, direction marks, byte order marks, soft hyphens) and unusual spaces in text, with each character's name, code point, count and line and column. Does not change the text. It can only report characters that reach it: chat apps can remove invisible characters from pasted messages, while text in an attached file arrives intact.",
     inputSchema: {
       type: "object",
       properties: { text: textInput },
