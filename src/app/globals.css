@@ -1169,3 +1169,33 @@ textarea:focus-visible {
   color: var(--ink);
   font-size: 17px;
 }
+
+/* Claude connector page */
+.connector-page code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+}
+
+.connector-page .connector-url {
+  display: block;
+  margin: 10px 0 4px;
+  border: 1px solid var(--line);
+  background: var(--paper-raised);
+  padding: 10px 14px;
+  color: var(--ink);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.connector-page ol,
+.connector-page ul {
+  padding-left: 22px;
+}
+
+.connector-page li + li {
+  margin-top: 8px;
+}
+
+.connector-page .comparison td {
+  color: var(--graphite);
+}
