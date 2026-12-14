@@ -1,4 +1,5 @@
 import { SITE_URL } from "@/lib/site";
+import { tools } from "@/lib/tools";
 
 export function GET() {
   const body = `# Unmark Text
@@ -12,6 +13,8 @@ Unmark Text does not claim to remove or universally detect statistical watermark
 ## Pages
 
 - Home and text cleaner: ${SITE_URL}
+- Tools index: ${SITE_URL}/tools
+${tools.map((tool) => `- ${tool.name}: ${SITE_URL}/${tool.slug}`).join("\n")}
 - Technical guide: ${SITE_URL}/how-ai-text-watermarks-work
 - Privacy: ${SITE_URL}/privacy
 - Source: https://github.com/rahulbansal16/unmarktext

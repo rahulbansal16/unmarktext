@@ -38,7 +38,9 @@ const characterLabels = new Map<number, string>([
 ]);
 
 const removableCodePoints = new Set(characterLabels.keys());
-const unusualSpacePattern = /[\u00a0\u1680\u2000-\u200a\u202f\u205f\u3000]/gu;
+export const invisibleCodePoints: ReadonlySet<number> = removableCodePoints;
+export const invisibleLabel = (codePoint: number) => characterLabels.get(codePoint) ?? "Invisible formatting character";
+export const unusualSpacePattern = /[\u00a0\u1680\u2000-\u200a\u202f\u205f\u3000]/gu;
 
 const formatCodePoint = (value: number) => `U+${value.toString(16).toUpperCase().padStart(4, "0")}`;
 

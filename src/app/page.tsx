@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { TextCleaner } from "@/components/TextCleaner";
 import { GITHUB_URL, SITE_URL } from "@/lib/site";
+import { tools } from "@/lib/tools";
 
 const faq = [
   {
@@ -91,6 +92,21 @@ export default function Home() {
             <p>Ordinary words and punctuation remain untouched. The tool does not “humanize” or rewrite your ideas.</p>
           </article>
         </div>
+      </section>
+
+      <section className="related-tools" aria-labelledby="tools-title">
+        <p className="eyebrow">More free tools</p>
+        <h2 id="tools-title">Other text fixes</h2>
+        <ul className="tool-grid">
+          {tools.map((tool) => (
+            <li key={tool.slug}>
+              <Link href={`/${tool.slug}`}>
+                <strong>{tool.name}</strong>
+                <span>{tool.description}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="explain-preview">
