@@ -12,6 +12,7 @@ export function Footer() {
         <Link href="/tools">Tools</Link>
         <Link href="/chatgpt-text-cleaner">ChatGPT text cleaner</Link>
         <Link href="/em-dash-remover">Em dash remover</Link>
+        <Link href="/claude-connector">Claude connector</Link>
         <Link href="/how-ai-text-watermarks-work">Watermark guide</Link>
         <Link href="/privacy">Privacy</Link>
         <Link href="/terms">Terms</Link>

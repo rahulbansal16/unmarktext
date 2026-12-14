@@ -15,6 +15,7 @@ Unmark Text does not claim to remove or universally detect statistical watermark
 - Home and text cleaner: ${SITE_URL}
 - Tools index: ${SITE_URL}/tools
 ${tools.map((tool) => `- ${tool.name}: ${SITE_URL}/${tool.slug}`).join("\n")}
+- Claude connector (MCP server ${SITE_URL}/mcp, no sign-in): ${SITE_URL}/claude-connector
 - Technical guide: ${SITE_URL}/how-ai-text-watermarks-work
 - Privacy: ${SITE_URL}/privacy
 - Source: https://github.com/rahulbansal16/unmarktext
